@@ -44,3 +44,4 @@ O [histórico de produção e custos](Producao/CUSTOS-KIE.md) registra os modelo
 - Solução: clone instantâneo no ElevenLabs a partir da amostra extraída (marina-voz-primeira-edicao.mp3, 29s).
 - **Voz: Marina v1 — voice_id `6RAAp6KYxQVwr2RyHa8S`** (pt-BR, female, young). Usar esta voz nos roteiros novos (Codex/Remotion/Caju).
 - Amandoca (`r2fkFV8WAqXq2AqBpgJT`) segue como alternativa da ficha original.
+- **Marina v2 (14/12/2026, preferida): voice_id `yUtBU0n5NlhCOgutrVrd`** — clone refeito só com falas limpas de abertura/encerramento (20s, sem ruído da extratora, sem remove-background-noise). A v1 soava mais aguda/contínua que a original. Na geração, usar velocidade levemente menor e pausas escritas no roteiro para reproduzir o ritmo espaçado da original.
